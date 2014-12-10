@@ -17,7 +17,7 @@ This library is an extension module for the cocos2d-js library. GAF stands for G
 All products listed are avaliable [here](http://gafmedia.com/downloads)
 
 # Tutorial
-- Installing extension
-- Converting animations
-- [[Playing your animation|Tutorial. Step 3 Playing your animation]]
-- Controling your animations
+- [[Installing extension|Tutorial.-Step-1-—-Installing-extension]]
+- [[Converting animations|Tutorial.-Step-1-—-Converting-animations]]
+- [[Playing your animation|Tutorial.-Step-3-—-Playing-your-animation]]
+- [[Controling your animations|Tutorial.-Step-3-—-Playing-Controling-your-animations]]
