@@ -1,4 +1,4 @@
-# GAF for cocos2d-js Tutorial
+GAF for cocos2d-js
 ## Playing your animation
 
 Now as we have animation converted we can play it using gaf.
