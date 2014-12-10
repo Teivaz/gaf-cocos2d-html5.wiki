@@ -19,5 +19,5 @@ All products listed are avaliable [here](http://gafmedia.com/downloads)
 # Tutorial
 - Installing extension
 - Converting animations
-- [[Playing your animation|tutorail_030_play_anim]]
+- [[Playing your animation|Tutorial. Step 3 Playing your animation]]
 - Controling your animations
