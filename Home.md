@@ -1,0 +1,23 @@
+# [GAF for cocos2d-js](http://gafmedia.com/)
+This library is an extension module for the cocos2d-js library. GAF stands for Generic Animation Format. Its main goal is to simplify 2d animations developing for games using Adobe Flash.
+
+# Products
+### Tools
+- GAF standalone converter
+- GAF web converter
+- GAF Adobe Flash extension
+
+### Runtimes
+- Cocos2d-js runtime
+- Cocos2d-x runtime
+- Cocos2d runtime
+- Unity runtime
+- Starling runtime
+
+All products listed are avaliable [here](http://gafmedia.com/downloads)
+
+# Tutorial
+- Installing extension
+- Converting animations
+- [[Playing your animation|tutorail_030_play_anim]]
+- Controling your animations
