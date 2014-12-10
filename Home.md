@@ -26,4 +26,4 @@ All products listed are avaliable [here](http://gafmedia.com/downloads)
 - [[Namespace|API.-Namespace]]
 - [[GAFAsset|API.-GAFAsset]]
 - [[GAFObject|API.-GAFObject]]
-- [[C++ bindings|API.-C++-Bindings]]
+- [[C++ bindings|API.-C​---Bindings]]
