@@ -20,4 +20,4 @@ All products listed are avaliable [here](http://gafmedia.com/downloads)
 - [[Installing extension|Tutorial.-Step-1-—-Installing-extension]]
 - [[Converting animations|Tutorial.-Step-2-—-Converting-animations]]
 - [[Playing your animation|Tutorial.-Step-3-—-Playing-your-animation]]
-- [[Controling your animations|Tutorial.-Step-4-—-Playing-Controling-your-animations]]
+- [[Controling your animations|Tutorial.-Step-4-—-Controling-your-animations]]
