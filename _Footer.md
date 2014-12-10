@@ -1,1 +1,1 @@
-[GAF for cocos2d-js](gafmedia.com)
+[GAF for cocos2d-js](http://gafmedia.com)
