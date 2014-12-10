@@ -21,3 +21,9 @@ All products listed are avaliable [here](http://gafmedia.com/downloads)
 - [[Converting animations|Tutorial.-Step-2-—-Converting-animations]]
 - [[Playing your animation|Tutorial.-Step-3-—-Playing-your-animation]]
 - [[Controling your animations|Tutorial.-Step-4-—-Controling-your-animations]]
+
+# API Reference
+- [[Namespace|API.-Namespace]]
+- [[GAFAsset|API.-GAFAsset]]
+- [[GAFObject|API.-GAFObject]]
+- [[C++ bindings|API.-C++-Bindings]]
