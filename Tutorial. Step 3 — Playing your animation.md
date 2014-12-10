@@ -27,7 +27,7 @@ Now we need to write some code that will play this animation.
 
 We are all set up. Just run the application and enjoy the the animation created in Flash playing in the web page without using flash player.
 
-# Tutorial explained
+## Tutorial explained
 When the cocos2d-js application is started it will automatically preload all resources specified in the global array `g_resources`. In order to place our resources there we need to create a new field in variable `res` located in the file `src/resource.js` as all its values are automatically stored to the `g_resources` in the last last lines of the file `src/resource.js`. And this will give us one more advantage. When we need to refer to any resource's file name we can write `res.love_gaf` instead of `"res/love_gaf.gaf"`, this will remove all typos in the file names, and will not give us any headache if we want to rename it.
 Now, when we have our resources preloaded by cocos2d we need create some sprites and stuff that will be drawn by cocos2d. 
 ```javasript
@@ -47,5 +47,5 @@ myAnimation.setPosition(size.width / 2, size.height / 2);
 ```
 Locate animation in the center of the screen.
 
-# Possible issues
+## Possible issues
 Animation is not displayed. Check the developers console for any error messages or warnings.
